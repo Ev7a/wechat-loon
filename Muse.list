@@ -1,0 +1,18 @@
+# NAME: Muse
+# UPDATED: 2026-12-14
+# VERSION: 1.0
+# STATUS: Experimental
+
+# Muse / Meta AI
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+
+# Cloud VM / Content
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN,meta-agents-apps.workers.dev
+
+# Authentication
+DOMAIN,auth.meta.com
+DOMAIN,accountscenter.meta.com
